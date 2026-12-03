@@ -36,6 +36,13 @@ export default function Index() {
     <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.container}>
       <Text style={styles.title}>Edit app/index.tsx to edit this screen. Kan</Text>
 
+      <Text style={styles.subtitle}>Week 5 : State (Health App)</Text>
+      <View style={[styles.list, { marginBottom: 24 }]}>
+        <Link href="/health" style={[styles.link, styles.week5Link]}>
+          <Text style={styles.linkText}>Health</Text>
+        </Link>
+      </View>
+
       <Text style={styles.subtitle}>Travel App (Merged Week 3 + Paper)</Text>
       <View style={[styles.list, { marginBottom: 24 }]}>
         <Link href="/travel-app" style={[styles.link, styles.appLink]}>
@@ -111,6 +118,9 @@ const styles = StyleSheet.create({
   },
   appLink: {
     backgroundColor: "#E5634D",
+  },
+  week5Link: {
+    backgroundColor: "#26A69A",
   },
   week3Link: {
     backgroundColor: "#FF7043",
